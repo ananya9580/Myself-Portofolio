@@ -16,4 +16,4 @@ This project replicates the basic layout and design .
 Open `index.html` in any browser to see the project.
 
 ## Live Demo
-[Click here to view](https://ananya9580.github.io/Myself-portofolio)
+[Click here to view](https://ananya9580.github.io/Myself-Portofolio/)
