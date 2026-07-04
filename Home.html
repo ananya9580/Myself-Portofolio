@@ -1,0 +1,166 @@
+<!-- ==========================================
+     HTML CODE (Isse <body> tag ke andar rakhein)
+     ========================================== -->
+<section id="home" class="home-section">
+    <div class="home-container">
+        <!-- Left Side: Text Content -->
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Ananya</h1>
+            <h2>And I'm a <span class="text-highlight">Web Developer & Designer</span></h2>
+            <p>Welcome to my portfolio! I love creating beautiful, responsive, and user-friendly websites. Explore my work and let's build something amazing together.</p>
+            
+            <!-- Buttons -->
+            <div class="btn-group">
+                <a href="contact.html" class="btn btn-primary">Hire Me</a>
+                <a href="services.html" class="btn btn-secondary">My Services</a>
+            </div>
+        </div>
+
+        <!-- Right Side: Profile Image -->
+        <div class="home-img">
+            <img src="my_image.jpg" alt="Ananya's Profile Picture">
+        </div>
+    </div>
+</section>
+
+
+<!-- ==========================================
+     CSS CODE (Isse style.css me paste karein)
+     ========================================== -->
+<style>
+.home-section {
+    padding: 80px 10%;
+    background-color: #f4f7f6;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.home-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+}
+
+.home-content {
+    flex: 1;
+}
+
+.home-content h3 {
+    font-size: 24px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.home-content h1 {
+    font-size: 56px;
+    font-weight: 700;
+    color: #111;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.home-content h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.text-highlight {
+    color:rgb(170,107,228); /* Blue Theme Color */
+}
+
+.home-content p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+/* Buttons Styling */
+.btn-group {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: rgb(170,107,228);
+    color: #fff;
+    border: 2px solid rgb(170,107,228);
+}
+
+.btn-primary:hover {
+    background-color: transparent;
+    color: rgb(170,107,228);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: rgb(170,107,228);
+    border: 2px solid rgb(170,107,228);
+}
+
+.btn-secondary:hover {
+    background-color: rgb(170,107,228);
+    color: #fff;
+}
+
+/* Profile Image Styling */
+.home-img {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.home-img img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50%; /* Image gol karne ke liye */
+    border: 8px solid #fff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.home-img img:hover {
+    transform: scale(1.03);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .home-container {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 30px;
+    }
+    
+    .home-content h1 {
+        font-size: 40px;
+    }
+    
+    .btn-group {
+        justify-content: center;
+    }
+
+    .home-img img {
+        width: 250px;
+        height: 250px;
+    }
+}
+</style>
