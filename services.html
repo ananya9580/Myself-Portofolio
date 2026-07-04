@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+    }
+
+    /* Services Section */
+    #services {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    #services h2 {
+      font-size: 36px;
+      color:white;
+      margin-bottom: 10px;
+    }
+
+    #services p {
+      color: #cbd5e1;
+      margin-bottom: 40px;
+    }
+
+    /* Service Cards */
+    .services-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      background: #111827;
+      border: 1px solid #1f2937;
+      width: 250px;
+      padding: 25px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      border-color:white;
+    }
+
+    .card h3 {
+      color:white;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #cbd5e1;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    /* Button */
+    .btn {
+      display: inline-block;
+      margin-top: 40px;
+      padding: 10px 20px;
+      background:white;
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      transition: 0.3s;
+    }
+  </style>
+</head>
+
+<body>
+
+  <section id="services">
+
+    <h2>My Services</h2>
+    <p>What I can do for you</p>
+
+    <div class="services-container">
+
+      <div class="card">
+        <h3>Web Design</h3>
+        <p>Modern and responsive website design using HTML & CSS.</p>
+      </div>
+
+      <div class="card">
+        <h3>Frontend Development</h3>
+        <p>Building interactive websites using JavaScript and React.</p>
+      </div>
+
+      <div class="card">
+        <h3>Responsive Design</h3>
+        <p>Mobile-friendly websites that work on all devices.</p>
+      </div>
+
+    </div>
+
+    <a href="contact.html" class="btn">Contact
